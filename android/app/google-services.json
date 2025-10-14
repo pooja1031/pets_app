@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "761485450233",
+    "firebase_url": "https://smart-waste-mangement-system-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-waste-mangement-system",
+    "storage_bucket": "smart-waste-mangement-system.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761485450233:android:f30faae97193e34a80fb28",
+        "android_client_info": {
+          "package_name": "com.example.pawfect_app_dogcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "761485450233-kqht7481tno7cbtasmu4aq3h1opd7ln2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeMN12nfvGCKJKlykw2c_7wT7IYBxy26A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "761485450233-kqht7481tno7cbtasmu4aq3h1opd7ln2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
