@@ -50,12 +50,14 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                           TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                     ),
                   ),
-                  SizedBox(
-                    width: 88,
-                  ),
-                  Text(
-                    "What to do??",
-                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                  Spacer(),
+                  Padding(
+                    padding: const EdgeInsets.only(right: 18.0),
+                    child: Text(
+                      "What to do??",
+                      style:
+                          TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+                    ),
                   )
                 ],
               ),
@@ -81,26 +83,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Deworming the pup for round worms and hook worms",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Deworming the pup for round worms and hook worms",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -125,26 +129,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Vaccination against Parvovirus and Distemper if bitch is not vaccinated",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Vaccination against Parvovirus and Distemper if bitch is not vaccinated",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -169,26 +175,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Booster Vaccination against Parvvovirus and Disttemper",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Booster Vaccination against Parvvovirus and Disttemper",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -213,26 +221,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Vaccination against Parvovirus and Distemper if bitch is not vaccinated",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Vaccination against Parvovirus and Distemper if bitch is not vaccinated",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -257,26 +267,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Booster Vccination against Parvovirus and Distemper",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Booster Vccination against Parvovirus and Distemper",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -301,26 +313,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Parvo,Adeno,Leptospirosis,Coronavirus,Parainfluenza,Bordetella",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Parvo,Adeno,Leptospirosis,Coronavirus,Parainfluenza,Bordetella",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -345,26 +359,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Deworming and Antirabies Vaccination",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Deworming and Antirabies Vaccination",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(
@@ -389,26 +405,28 @@ class _ScreenVaccinationAgesState extends State<ScreenVaccinationAges> {
                       ),
                     ),
                   ),
-                  Container(
-                    color: Color.fromARGB(
-                      255,
-                      28,
-                      163,
-                      41,
-                    ),
-                    width: 260,
-                    height: 65,
-                    child: Center(
-                      child: Padding(
-                        padding: const EdgeInsets.only(left: 12.0),
-                        child: Text(
-                          "Regular deworming every 3 to 4 months,thereafter",
-                          style: TextStyle(
-                              fontSize: 15, fontWeight: FontWeight.normal),
+                  Expanded(
+                    child: Container(
+                      color: Color.fromARGB(
+                        255,
+                        28,
+                        163,
+                        41,
+                      ),
+                      height: 65,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.only(left: 12.0),
+                          child: Text(
+                            "Regular deworming every 3 to 4 months,thereafter",
+                            style: TextStyle(
+                                fontSize: 13, fontWeight: FontWeight.normal),
+                          ),
                         ),
                       ),
                     ),
                   ),
+                  SizedBox(width: 15),
                 ],
               ),
               SizedBox(

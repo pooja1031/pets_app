@@ -33,7 +33,9 @@ class _ScreenChatBotState extends State<ScreenChatBot> {
               toolbarHeight: 90,
               backgroundColor: Colors.white,
               title: const Padding(
-                padding: EdgeInsets.only(left: 109.0, ),
+                padding: EdgeInsets.only(
+                  left: 109.0,
+                ),
                 child: Text(
                   //"Go ahead and ask\nMe Your Questions ?",
                   "VetExpert",
@@ -45,34 +47,31 @@ class _ScreenChatBotState extends State<ScreenChatBot> {
                 ),
               ),
               actions: [
-    
-    Padding(
-      padding: EdgeInsets.only(right: 16.0),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(25), // Circular shape
-        child: Image.asset(
-          'assets/Images/smile.png', // Make sure to add this path in your pubspec.yaml
-          width: 40,
-          height: 40,
-          fit: BoxFit.cover,
-        ),
-      ),
-    ),
-  ],
+                Padding(
+                  padding: EdgeInsets.only(right: 16.0),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(25), // Circular shape
+                    child: Image.asset(
+                      'assets/Images/smile.png', // Make sure to add this path in your pubspec.yaml
+                      width: 40,
+                      height: 40,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                ),
+              ],
             ),
             body: Container(
-              decoration:const BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [
-                Color.fromARGB(255, 255, 255, 255), 
-                Color.fromARGB(255, 255, 253, 252),    
-
-         
-          ],
-        ),
-        ),
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    Color.fromARGB(255, 255, 255, 255),
+                    Color.fromARGB(255, 255, 253, 252),
+                  ],
+                ),
+              ),
               child: Column(
                 children: [
                   Expanded(child: MessagesScreen(messages: messages)),
@@ -122,12 +121,22 @@ class _ScreenChatBotState extends State<ScreenChatBot> {
       setState(() {
         addMessage(Message(text: DialogText(text: [text])), true);
       });
-      DetectIntentResponse response = await dialogFlowtter.detectIntent(
-          queryInput: QueryInput(text: TextInput(text: text)));
-      if (response.message == null) return;
-      setState(() {
-        addMessage(response.message!);
-      });
+      try {
+        DetectIntentResponse response = await dialogFlowtter.detectIntent(
+            queryInput: QueryInput(text: TextInput(text: text)));
+        if (response.message == null) return;
+        setState(() {
+          addMessage(response.message!);
+        });
+      } catch (e) {
+        print("DialogFlowtter Error: $e");
+        setState(() {
+          addMessage(Message(
+              text: DialogText(text: [
+            "Sorry, I encountered an error connecting to the server. Check logs."
+          ])));
+        });
+      }
     }
   }
 

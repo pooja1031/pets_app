@@ -1,4 +1,3 @@
-
 // dog_gender_screen.dart
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -43,12 +42,9 @@ class _DogGenderScreenState extends State<DogGenderScreen> {
         age: widget.age,
       );
 
-      await FirebaseFirestore.instance
-          .collection('users')
-          .doc(user.uid)
-          .update({
+      await FirebaseFirestore.instance.collection('users').doc(user.uid).set({
         'dogDetails': dogDetails.toMap(),
-      });
+      }, SetOptions(merge: true));
 
       Navigator.pushAndRemoveUntil(
         context,
@@ -72,7 +68,7 @@ class _DogGenderScreenState extends State<DogGenderScreen> {
               gradient: LinearGradient(
                 colors: [
                   Color(0xFFE6E1DD),
-                Color.fromARGB(255, 200, 234, 203),
+                  Color.fromARGB(255, 200, 234, 203),
                 ],
               ),
             ),
@@ -99,13 +95,19 @@ class _DogGenderScreenState extends State<DogGenderScreen> {
                   SizedBox(
                     width: double.infinity,
                     child: ElevatedButton(
-style: ElevatedButton.styleFrom(
-                    backgroundColor: const Color.fromARGB(255, 28, 163, 41), // Set background color to green
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(10), // Set circular border radius
-                    ),
-                    padding: EdgeInsets.symmetric(vertical: 12, horizontal: 40), // Adjust the height and width
-                  ),                       onPressed: selectedGender == null ? null : _saveDogDetails,
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: const Color.fromARGB(
+                            255, 28, 163, 41), // Set background color to green
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(
+                              10), // Set circular border radius
+                        ),
+                        padding: EdgeInsets.symmetric(
+                            vertical: 12,
+                            horizontal: 40), // Adjust the height and width
+                      ),
+                      onPressed:
+                          selectedGender == null ? null : _saveDogDetails,
                       child: Text('Finish'),
                     ),
                   ),
